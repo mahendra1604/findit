@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="40dp"
+    android:height="40dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Rounded Squircle Icon Container with Royal Blue to Purple Gradient -->
+    <path
+        android:pathData="M 22,6 C 10,6 6,10 6,22 L 6,86 C 6,98 10,102 22,102 L 86,102 C 98,102 102,98 102,86 L 102,22 C 102,10 98,6 86,6 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="10"
+                android:startY="10"
+                android:endX="98"
+                android:endY="98"
+                android:type="linear">
+                <item android:color="#1E40AF" android:offset="0.0" />
+                <item android:color="#2563EB" android:offset="0.45" />
+                <item android:color="#7C3AED" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Handle Shadow -->
+    <path
+        android:pathData="M 61,64 L 77,80"
+        android:strokeWidth="7.5"
+        android:strokeColor="#25000000"
+        android:strokeLineCap="round" />
+
+    <!-- Magnifying Glass Handle -->
+    <path
+        android:pathData="M 61,61 L 77,77"
+        android:strokeWidth="7"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+
+    <!-- Handle Accent Tip (Golden Amber Grip Band) -->
+    <path
+        android:pathData="M 72,72 L 77,77"
+        android:strokeWidth="7"
+        android:strokeColor="#FBBF24"
+        android:strokeLineCap="round" />
+
+    <!-- Lens Inner Soft Glow Tint -->
+    <path
+        android:pathData="M 48,48 m -16,0 a 16,16 0 1,0 32,0 a 16,16 0 1,0 -32,0"
+        android:fillColor="#15FFFFFF" />
+
+    <!-- Main Magnifying Search Ring -->
+    <path
+        android:pathData="M 48,48 m -18,0 a 18,18 0 1,0 36,0 a 18,18 0 1,0 -36,0"
+        android:strokeWidth="6"
+        android:strokeColor="#FFFFFF"
+        android:fillColor="#00000000" />
+
+    <!-- Main AI Sparkle Star (The Found Item Beacon) inside Lens -->
+    <path
+        android:pathData="M 48,37 Q 48,48 37,48 Q 48,48 48,59 Q 48,48 59,48 Q 48,48 48,37 Z"
+        android:fillColor="#FBBF24" />
+
+    <!-- Bright White Core of the Star -->
+    <path
+        android:pathData="M 48,48 m -3,0 a 3,3 0 1,0 6,0 a 3,3 0 1,0 -6,0"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Secondary Floating AI Sparkle (Top-Right) -->
+    <path
+        android:pathData="M 74,27 Q 74,33 68,33 Q 74,33 74,39 Q 74,33 80,33 Q 74,33 74,27 Z"
+        android:fillColor="#FBBF24" />
+
+    <!-- Micro Star Sparkle (Bottom-Left) -->
+    <path
+        android:pathData="M 27,62 Q 27,66 23,66 Q 27,66 27,70 Q 27,66 31,66 Q 27,66 27,62 Z"
+        android:fillColor="#93C5FD" />
+</vector>

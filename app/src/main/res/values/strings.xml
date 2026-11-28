@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">FindIt Campus</string>
+    <string name="tagline">Smart Campus Lost &amp; Found</string>
+    
+    <!-- Navigation -->
+    <string name="nav_feed">Feed</string>
+    <string name="nav_post">Post</string>
+    <string name="nav_ai_match">Matches</string>
+    <string name="nav_ai_assistant">Assistant</string>
+
+    <!-- Filters & Tabs -->
+    <string name="tab_all">All Items</string>
+    <string name="tab_lost">Lost Items</string>
+    <string name="tab_found">Found Items</string>
+    <string name="search_hint">Search items, locations, or tags…</string>
+    
+    <!-- Status -->
+    <string name="status_lost">LOST</string>
+    <string name="status_found">FOUND</string>
+    <string name="status_claimed">RESOLVED</string>
+    
+    <!-- AI -->
+    <string name="ai_smart_match">AI Smart Match</string>
+    <string name="ai_auto_tag">AI Auto-Analyze Image</string>
+    <string name="ai_claim_verify">AI Claim Verification</string>
+    <string name="ai_analyzing">Analyzing item with Gemini AI…</string>
+</resources>

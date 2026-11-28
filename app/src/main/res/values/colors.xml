@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Primary -->
+    <color name="primary">#2563EB</color>
+    <color name="primary_dark">#1D4ED8</color>
+    <color name="primary_light">#DBEAFE</color>
+    
+    <!-- Accent & Status -->
+    <color name="accent_lost">#EF4444</color>
+    <color name="accent_lost_bg">#FEE2E2</color>
+    <color name="accent_found">#10B981</color>
+    <color name="accent_found_bg">#D1FAE5</color>
+    <color name="accent_claimed">#64748B</color>
+    <color name="accent_claimed_bg">#F1F5F9</color>
+    <color name="status_pending">#D97706</color>
+    <color name="status_pending_bg">#FEF3C7</color>
+    <color name="status_verified">#0284C7</color>
+    <color name="status_verified_bg">#E0F2FE</color>
+    
+    <!-- AI Brand Special -->
+    <color name="ai_primary">#7C3AED</color>
+    <color name="ai_secondary">#8B5CF6</color>
+    <color name="ai_light">#EDE9FE</color>
+    <color name="ai_badge">#4C1D95</color>
+
+    <!-- Surfaces & Neutrals -->
+    <color name="surface_background">#F8FAFC</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_stroke">#E2E8F0</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_tertiary">#94A3B8</color>
+    <color name="divider">#E2E8F0</color>
+
+    <!-- Essentials -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
